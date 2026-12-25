@@ -113,7 +113,7 @@ foreach ($skill in $skillsAAS) {
             New-Item -ItemType Directory -Force -Path $destDir | Out-Null
         }
         $destFile = Join-Path $destDir "SKILL.md"
-        [System.IO.File]::WriteAllText($destFile, $compiledContent, [System.Text.Encoding]::UTF8)
+        [System.IO.File]::WriteAllText($destFile, $compiledContent, (New-Object System.Text.UTF8Encoding($false)))
     }
     
     Write-Host "  Skill AAS compilada: $folderName" -ForegroundColor Green
