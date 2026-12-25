@@ -5,7 +5,7 @@ description: Consulta la bóveda de arquitectura compartida (estándares canóni
 
 # Architecture Vault (on-demand lookup)
 
-Vault root: `C:\Users\lolpl\.gemini\antigravity\scratch\architecture-vault`
+Vault root: `~/.gemini/antigravity/scratch/architecture-vault` (`~` = current user home, `%USERPROFILE%` on Windows)
 Shared by several AIs. The vault is the source of truth — never copy its content into memory or other files; read it when needed.
 
 ## Protocol
