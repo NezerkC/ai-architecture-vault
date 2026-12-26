@@ -115,7 +115,7 @@ Sistema integral de arquitectura de software, infraestructura cloud-native y met
 - [[Skill AAS Frontend Design]] — *Implementación de componentes, Tailwind y Server Components*
 
 ### 14. Skills Globales (SSOT de skills ejecutables)
-Carpetas `14-Skills-Globales/<nombre>/SKILL.md` con frontmatter `name`/`description`, listas para instalar en cualquier harness: `architecture-vault` (consulta bajo demanda de esta bóveda), `architecture-audit`, `cazador-de-webs`, `context-distiller`, `critic`, `excalidraw-skill`, `harness-configurator`, `nlm-skill`, `production-project-architect`, `project-critic-optimizer`, `sdd-orchestrator`, `start-new-project`, `windows-computer-use`.
+Carpetas `14-Skills-Globales/<nombre>/SKILL.md` con frontmatter `name`/`description`, listas para instalar en cualquier harness: `architecture-vault` (consulta bajo demanda de esta bóveda), `architecture-audit`, `architecture-radar-semanal` (radar semanal + triaje a Pilar/Agente/Skill/Especificación), `cazador-de-webs`, `context-distiller`, `critic`, `excalidraw-skill`, `harness-configurator`, `nlm-skill`, `production-project-architect`, `project-critic-optimizer`, `sdd-orchestrator`, `start-new-project`, `windows-computer-use`.
 
 ---
 

@@ -1,0 +1,63 @@
+name: Vault Governance & Weekly Topic Audit
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+  schedule:
+    # Todos los lunes a las 12:00 UTC (09:00 America/Santiago)
+    - cron: "0 12 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: vault-governance-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate-vault:
+    name: Lint Vault, Compile Native Skills & Run Radar TDD
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install governance & CDD validation dependencies
+        run: python -m pip install --upgrade pip pyyaml pydantic mypy pytest ruff
+
+      - name: Verify Vault Graph, WikiLinks & UTF-8 No-BOM (Fitness Function)
+        run: python check_vault.py
+
+      - name: Compile Native Skills (Cross-Platform Verification)
+        run: python compilar_agentes.py
+
+      - name: Strict Typechecking (mypy --strict) & Linting (ruff)
+        run: |
+          python -m mypy --strict compilar_agentes.py \
+            14-Skills-Globales/architecture-radar-semanal/scripts/radar_vault.py \
+            14-Skills-Globales/architecture-radar-semanal/tests/test_radar_vault.py
+          ruff check compilar_agentes.py check_vault.py 14-Skills-Globales/architecture-radar-semanal/
+
+      - name: Run Weekly Radar & Triage Engine TDD Suite
+        run: python -m pytest -q 14-Skills-Globales/architecture-radar-semanal/tests/test_radar_vault.py
+
+      - name: Export Weekly Topic Matrix Snapshot Artifact
+        run: |
+          mkdir -p .artifacts
+          python 14-Skills-Globales/architecture-radar-semanal/scripts/radar_vault.py topics \
+            --vault-root . > .artifacts/vault_topics_inventory.json
+
+      - name: Upload Weekly Topic Inventory
+        uses: actions/upload-artifact@v4
+        with:
+          name: vault-topics-inventory
+          path: .artifacts/vault_topics_inventory.json
+          retention-days: 30

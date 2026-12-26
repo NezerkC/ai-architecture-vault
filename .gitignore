@@ -17,6 +17,9 @@ desktop.ini
 __pycache__/
 *.pyc
 .venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 
 # Local agent state
 .atl/

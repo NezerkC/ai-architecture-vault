@@ -1,0 +1,168 @@
+{
+  "$defs": {
+    "MadurezTecnologica": {
+      "enum": [
+        "ga_estable",
+        "estandar_oficial",
+        "rc_adopcion_temprana"
+      ],
+      "title": "MadurezTecnologica",
+      "type": "string"
+    },
+    "NaturalezaNovedad": {
+      "enum": [
+        "dominio_ortogonal",
+        "estandar_referencia",
+        "workflow_ejecutable",
+        "evolucion_existente"
+      ],
+      "title": "NaturalezaNovedad",
+      "type": "string"
+    },
+    "NoveltyFinding": {
+      "additionalProperties": false,
+      "description": "Contrato formal de entrada para cada novedad descubierta por los subagentes.",
+      "properties": {
+        "id": {
+          "minLength": 3,
+          "pattern": "^[a-z0-9][a-z0-9_-]*$",
+          "title": "Id",
+          "type": "string"
+        },
+        "titulo": {
+          "maxLength": 140,
+          "minLength": 8,
+          "title": "Titulo",
+          "type": "string"
+        },
+        "pilar_id": {
+          "description": "Carpeta del pilar (ej. 03-Contratos-Validacion o 00-Nuevo)",
+          "title": "Pilar Id",
+          "type": "string"
+        },
+        "naturaleza": {
+          "$ref": "#/$defs/NaturalezaNovedad"
+        },
+        "madurez": {
+          "$ref": "#/$defs/MadurezTecnologica"
+        },
+        "severidad": {
+          "$ref": "#/$defs/SeveridadImpacto"
+        },
+        "tiene_agente_dueno_actual": {
+          "description": "True si un Agente *.md o ADR existente ya gobierna directamente este tópico.",
+          "title": "Tiene Agente Dueno Actual",
+          "type": "boolean"
+        },
+        "requiere_ejecucion_automatizada": {
+          "default": false,
+          "description": "True si el valor principal proviene de un script/CLI/subagente ejecutable.",
+          "title": "Requiere Ejecucion Automatizada",
+          "type": "boolean"
+        },
+        "agrupa_multiples_especialistas_futuros": {
+          "default": false,
+          "description": "True solo si inaugura un Bounded Context ortogonal con 3+ agentes futuros.",
+          "title": "Agrupa Multiples Especialistas Futuros",
+          "type": "boolean"
+        },
+        "notas_relacionadas": {
+          "description": "Nombres exactos de notas existentes (sin corchetes) para trazabilidad WikiLink.",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1,
+          "title": "Notas Relacionadas",
+          "type": "array"
+        },
+        "nombre_artefacto_sugerido": {
+          "description": "Nombre propuesto de Agente, Skill slug o sección de especificación.",
+          "minLength": 3,
+          "title": "Nombre Artefacto Sugerido",
+          "type": "string"
+        },
+        "evidencia_funcional": {
+          "minLength": 20,
+          "title": "Evidencia Funcional",
+          "type": "string"
+        },
+        "impacto_arquitectonico": {
+          "minLength": 20,
+          "title": "Impacto Arquitectonico",
+          "type": "string"
+        },
+        "propuesta_concreta": {
+          "minLength": 20,
+          "title": "Propuesta Concreta",
+          "type": "string"
+        },
+        "fuentes_verificadas": {
+          "items": {
+            "type": "string"
+          },
+          "title": "Fuentes Verificadas",
+          "type": "array"
+        }
+      },
+      "required": [
+        "id",
+        "titulo",
+        "pilar_id",
+        "naturaleza",
+        "madurez",
+        "severidad",
+        "tiene_agente_dueno_actual",
+        "notas_relacionadas",
+        "nombre_artefacto_sugerido",
+        "evidencia_funcional",
+        "impacto_arquitectonico",
+        "propuesta_concreta"
+      ],
+      "title": "NoveltyFinding",
+      "type": "object"
+    },
+    "SeveridadImpacto": {
+      "enum": [
+        "critica",
+        "alta",
+        "media"
+      ],
+      "title": "SeveridadImpacto",
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "semana_iso": {
+      "pattern": "^\\d{4}-W\\d{2}$",
+      "title": "Semana Iso",
+      "type": "string"
+    },
+    "fecha_ejecucion": {
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}$",
+      "title": "Fecha Ejecucion",
+      "type": "string"
+    },
+    "resumen_ejecutivo": {
+      "minLength": 30,
+      "title": "Resumen Ejecutivo",
+      "type": "string"
+    },
+    "hallazgos": {
+      "items": {
+        "$ref": "#/$defs/NoveltyFinding"
+      },
+      "minItems": 1,
+      "title": "Hallazgos",
+      "type": "array"
+    }
+  },
+  "required": [
+    "semana_iso",
+    "fecha_ejecucion",
+    "resumen_ejecutivo",
+    "hallazgos"
+  ],
+  "title": "RadarBatchInput",
+  "type": "object"
+}
