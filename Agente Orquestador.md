@@ -116,5 +116,5 @@ Punto de entrada: [[Indice General]]. Ruteo entre pilares: [[00-Mapa-Ruteo-Dijks
 
 ## 5. Ecosistema de Agentes y Motores de Acción (Action Engines) Homologados
 - **Manus (manus.im):** Motor de acción (Action Engine) avalado para extender el alcance de ejecución de tareas, automatizar flujos complejos de trabajo y pasar de la respuesta (LLM estándar) a la acción (Hands On AI). Integrado transversalmente como arnés de ejecución u orquestador auxiliar.
-- **SDD Orchestrator (Antigravity Mission Control):** Arnés de ejecución nativo basado en Spec-Driven Development. Coordina dinámicamente las fases de ingeniería (`explore`, `propose`, `spec`, `design`, `tasks`, `apply`, `verify`, `archive`) consumiendo los patrones, contratos y gobernanza definidos en esta bóveda.
+- **SDD Orchestrator + ODD:** SDD planifica los cambios con diseño abierto (`explore`, `propose`, `spec`, `design`) y ODD (`gentle-ai`) los implementa, verifica y cierra a partir de `odd/tasks/<cambio>.md`, consumiendo los patrones, contratos y gobernanza definidos en esta bóveda.
 

@@ -120,7 +120,7 @@ Las siguientes 22 skills están sincronizadas y disponibles en `.agents/skills/`
 
 ### Skills Globales de Metodología y Orquestación:
 1. `production-project-architect`: Orquestador maestro end-to-end de producción (DDD, Hexagonal, DB ACID, TDD, CI/CD).
-2. `sdd-orchestrator`: Orquestador Spec-Driven Development (fases: explore, propose, spec, design, tasks, apply, verify, archive).
+2. `sdd-orchestrator`: Planifica con SDD los cambios con diseño abierto (explore, propose, spec, design) y entrega `odd/tasks/<cambio>.md` a ODD, que implementa, verifica y cierra.
 3. `start-new-project`: Onboarding y descubrimiento guiado por Product Manager y Scrum Master.
 4. `architecture-audit`: Auditoría exhaustiva de arquitectura de software, distribución de capas y remediación.
 5. `project-critic-optimizer`: Evaluación bajo estrés, benchmark y optimización multiagente sin complacencia.
