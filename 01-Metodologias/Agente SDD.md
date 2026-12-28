@@ -77,7 +77,7 @@ Con el diseño aprobado se crea `odd/tasks/<cambio>.md`: requerimientos y restri
 
 Si la implementación demuestra que una decisión aprobada era incorrecta, esa decisión vuelve a `spec` y `design`; el resto del trabajo sigue.
 
-> Las antiguas fases `sdd-tasks`, `sdd-apply`, `sdd-verify` y `sdd-archive` pasaron a ODD. El arnés que ejecuta este flujo es la skill `14-Skills-Globales/sdd-orchestrator`.
+> Las antiguas fases `sdd-tasks`, `sdd-apply`, `sdd-verify` y `sdd-archive` pasaron a ODD. El arnés que ejecuta este flujo es la skill `14-Skills-Globales/sdd-orchestrator`. Para instalarlo en un equipo, ver [[00-Guia-SDD-con-ODD]].
 
 ---
 

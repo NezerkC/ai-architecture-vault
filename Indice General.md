@@ -22,6 +22,7 @@ Sistema integral de arquitectura de software, infraestructura cloud-native y met
 - [[00-Catalogo-Skills-Multiagente]] — *Workflows multiagente y orden de ejecución*
 - [[00-Protocolo-Ingesta-Repositorios]] — *Triaje de repositorios y dependencias externas antes de incorporarlos*
 - [[ADR-001-Escalabilidad-Skills]] · [[Hub-Seguridad]] — *Hubs relacionales y su justificación*
+- [[00-Guia-SDD-con-ODD]] — *Instalar y usar SDD con ODD en cualquier equipo después de un pull*
 - [[00-Buzon-Mejoras]] — *Propuestas de mejora compartidas entre IAs (pendientes de aprobación)*
 - Plantillas: [[00-TEMPLATE-Skill-Especialista]] · [[00-TEMPLATE-Pilar-Dominio]] · [[00-TEMPLATE-Hub-Relacional]]
 

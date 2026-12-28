@@ -12,6 +12,7 @@ Obsidian knowledge vault (Spanish content) of architecture specialists and execu
 2. For end-to-end design, follow `Agente Orquestador.md` (phase DAG in its frontmatter) and `00-Mapa-Ruteo-Dijkstra.md`.
 3. For a concrete standard, read that one note (e.g. `05-Resiliencia/Agente Outbox.md`). Each note's frontmatter lists `dependencias` / `siguiente_paso` — follow links only when needed.
 4. Executable skills live in `14-Skills-Globales/<name>/SKILL.md` (native `name`/`description` frontmatter).
+5. When the user asks to pull `main` or update this vault, follow `00-Guia-SDD-con-ODD.md` section 2 after the pull: it refreshes the skills installed on that machine. Installing `gentle-ai` (section 3) always needs the user's explicit approval.
 
 ## 2. Vault Layout
 

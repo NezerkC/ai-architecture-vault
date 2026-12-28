@@ -32,6 +32,7 @@ El **`[[Agente Orquestador]]`** utiliza algoritmos de ruteo (Dijkstra) para traz
 ```text
 architecture-vault/
 ├── 00-Catalogo-Skills-Multiagente.md   # Registro maestro de agentes
+├── 00-Guia-SDD-con-ODD.md             # Instalar y usar SDD con ODD tras un pull
 ├── 00-Mapa-Red-Metro-Lineas.md        # Líneas y flujos transversales
 ├── 00-Mapa-Ruteo-Dijkstra.md          # Matriz de pesos y costos de ruteo
 ├── 00-Ontologia-Metro.md              # Glosario y modelo conceptual
