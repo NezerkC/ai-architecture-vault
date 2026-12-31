@@ -13,6 +13,7 @@ Obsidian knowledge vault (Spanish content) of architecture specialists and execu
 3. For a concrete standard, read that one note (e.g. `05-Resiliencia/Agente Outbox.md`). Each note's frontmatter lists `dependencias` / `siguiente_paso` — follow links only when needed.
 4. Executable skills live in `14-Skills-Globales/<name>/SKILL.md` (native `name`/`description` frontmatter).
 5. When the user asks to pull `main` or update this vault, follow `00-Guia-SDD-con-ODD.md` section 2 after the pull: it refreshes the skills installed on that machine. Installing `gentle-ai` (section 3) always needs the user's explicit approval.
+6. After installing or reverting an agent upgrade on a machine, log it as described in `00-Registro-Agents-Upgrades.md`. This repository is public: use the `equipo-N` alias, never hostnames, usernames, addresses or secrets.
 
 ## 2. Vault Layout
 

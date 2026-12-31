@@ -36,6 +36,7 @@ architecture-vault/
 ├── 00-Mapa-Red-Metro-Lineas.md        # Líneas y flujos transversales
 ├── 00-Mapa-Ruteo-Dijkstra.md          # Matriz de pesos y costos de ruteo
 ├── 00-Ontologia-Metro.md              # Glosario y modelo conceptual
+├── 00-Registro-Agents-Upgrades.md     # Historial de upgrades de agentes por equipo
 ├── 00-TEMPLATE-*.md                   # Plantillas oficiales para nuevas notas
 ├── 01-Metodologias/                   # XDD (TDD, BDD, DDD, CDD, RDD, EDD, SDD)
 ├── 02-Patrones/                       # Hexagonal, Clean, Modular, EDA, CQRS
